@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CertEase - Login</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Language Selector Styling */
+    .language-selector {
+      max-width: 480px;
+      margin: 20px auto 0;
+      padding: 12px;
+      background: #f9fbff;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      justify-content: center;
+    }
+    
+    .language-selector label {
+      font-size: 14px;
+      font-weight: 500;
+      color: #334155;
+    }
+    
+    .language-dropdown {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      background: white;
+    }
+    
+    .language-dropdown:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(0, 71, 171, 0.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- Login Container -->
+  <div class="container login-container">
+    
+    <!-- Language Selector -->
+    <div class="language-selector">
+      <label for="languageSelect">🌐 <span data-translate="selectLanguage">Language</span>:</label>
+      <select id="languageSelect" class="language-dropdown">
+        <option value="en">English</option>
+        <option value="mr">मराठी (Marathi)</option>
+        <option value="hi">हिंदी (Hindi)</option>
+      </select>
+    </div>
+
+    <!-- Header -->
+    <div class="login-header">
+      <h2 data-translate="loginTitle">🔐 CertEase – Login</h2>
+      <p class="subtitle" data-translate="loginSubtitle">Secure access for Post Office operators</p>
+    </div>
+
+    <!-- Session Box: Shows when user is already logged in -->
+    <div id="sessionBox" class="card session-card" style="display: none;">
+      <div class="session-info">
+        <div class="session-details">
+          <div class="session-username">
+            <span data-translate="signedInAs">Signed in as</span> <strong id="sessionUser"></strong>
+          </div>
+          <div class="session-subtitle" data-translate="useAccountOrSwitch">Use this account or switch to another</div>
+        </div>
+        <div class="session-actions">
+          <button id="continueBtn" class="btn btn-primary" data-translate="continueBtn">Continue</button>
+          <button id="logoutBtn" class="btn btn-danger" data-translate="logoutBtn">Logout</button>
+        </div>
+      </div>
+      <div class="session-switch">
+        <button id="switchBtn" class="link-btn" data-translate="switchAccount">Switch account</button>
+      </div>
+    </div>
+
+    <!-- Login/Register Form -->
+    <div class="card auth-card" id="authCard">
+      <form id="authForm" autocomplete="on">
+        
+        <!-- Username Field -->
+        <div class="form-group">
+          <label for="username" data-translate="usernameLabel">Username</label>
+          <input 
+            id="username" 
+            type="text" 
+            data-placeholder="usernamePlaceholder"
+            autocomplete="username"
+            required
+          />
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-group">
+          <label for="password" data-translate="passwordLabel">Password</label>
+          <input 
+            id="password" 
+            type="password" 
+            data-placeholder="passwordPlaceholder"
+            autocomplete="current-password"
+            required
+          />
+        </div>
+
+        <!-- Show Password Checkbox -->
+        <div class="form-checkbox">
+          <input id="showPass" type="checkbox" />
+          <label for="showPass" data-translate="showPassword">Show password</label>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="btn-row">
+          <button type="button" id="loginBtn" class="btn btn-primary" data-translate="loginButton">Login</button>
+          <button type="button" id="registerBtn" class="btn btn-accent" data-translate="registerButton">Register</button>
+        </div>
+
+        <!-- Message Display Area -->
+        <div id="message" class="message" aria-live="polite"></div>
+      </form>
+
+      <!-- Info Footer -->
+      <div class="auth-footer">
+        <p class="info-text">
+          💡 <strong data-translate="tipLabel">Tip:</strong> <span data-translate="tipText">Passwords are stored locally (hashed). This demo is client-only – for production you need a backend.</span>
+        </p>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- JavaScript -->
+  <script src="translations.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

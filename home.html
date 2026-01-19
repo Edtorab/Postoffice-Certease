@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PostOffice CertEase - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <strong>🏤 CertEase</strong>
+    </div>
+    <div class="navbar-links">
+      <a href="home.html" class="active" data-translate="home">Home</a>
+      <a href="login.html" data-translate="login">Login</a>
+      <a href="upload.html" data-translate="upload">Upload</a>
+      <a href="user.html" data-translate="userForm">User Form</a>
+      <a href="history.html" data-translate="history">History</a>
+      <a href="about.html" data-translate="about">About</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="card hero">
+      <h1 id="welcomeTitle" data-translate="welcomeTitle">Welcome to PostOffice CertEase</h1>
+      <p id="welcomeSubtitle" data-translate="welcomeSubtitle">A lightweight assistant for certificate uploads – validate, compress, and manage with ease.</p>
+      <p class="hero-subtitle" id="welcomeDesc" data-translate="welcomeDesc">
+        Helping Post Office CSCs and Digital Seva Kendras serve citizens better with smart document processing.
+      </p>
+      <a href="upload.html" class="btn btn-accent" data-translate="startUpload">🚀 Start Upload</a>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📁</div>
+        <h3 data-translate="easyUpload">Easy Upload</h3>
+        <p data-translate="easyUploadDesc">Drag and drop multiple files or click to browse</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🗜️</div>
+        <h3 data-translate="autoCompress">Auto Compress</h3>
+        <p data-translate="autoCompressDesc">Automatically reduces files under 250KB</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3 data-translate="formatConvert">Format Convert</h3>
+        <p data-translate="formatConvertDesc">Convert JPG, PNG to portal-ready PDFs</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌐</div>
+        <h3 data-translate="multiLanguage">Multi-Language</h3>
+        <p data-translate="multiLanguageDesc">English, Marathi, and Hindi support</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p data-translate="footer">&copy; 2025 PostOffice CertEase | Built for CSC & Post Office</p>
+  </footer>
+
+  <script src="translations.js"></script>
+</body>
+</html>
